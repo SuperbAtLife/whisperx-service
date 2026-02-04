@@ -1,0 +1,7 @@
+flask>=3.0
+celery[redis]>=5.3
+whisperx @ git+https://github.com/m-bain/whisperx.git
+torch>=2.0
+torchaudio
+ffmpeg-python
+gunicorn>=21.0
